@@ -1,6 +1,5 @@
 # Signa | Sign Language Translator
 
-**[Try Signa in your browser →](https://kiino88.github.io/sign-language-translator/)**
 
 Select **Start translating** and allow camera access. When **Ready** appears, sign one word at a time. Signa displays the word in English or Arabic.
 
@@ -39,3 +38,5 @@ The browser tracks landmarks on the hands, face and upper body. It applies the s
 ## Scope and limitations
 
 Signa recognizes one sign at a time. It cannot interpret continuous signing or translate full sentences. Arabic and English are text output options for the same set of gestures. The model can misclassify unfamiliar movements, so confirm the intended meaning with the signer. For medical conversations, use a qualified interpreter.
+
+**[Try Signa in your browser →](https://kiino88.github.io/sign-language-translator/)**
